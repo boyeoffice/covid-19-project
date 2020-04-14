@@ -6,8 +6,8 @@
   "private": false,
   "scripts": {
     "lint": "eslint ./src/",
-    "start": "node ./backend/index.js",
-    "dev": "nodemon .backend/index.js"
+    "start": "node init && node ./backend/index.js",
+    "dev": "node init && nodemon .backend/index.js"
   },
   "dependencies": {
     "on-covid-19": "^0.1.3"
